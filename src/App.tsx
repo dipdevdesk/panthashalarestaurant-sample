@@ -10,43 +10,6 @@ const links = [{label:'Home',id:'home'},{label:'Our Story',id:'story'},{label:'E
 
 type CartState = ReturnType<typeof useRestaurantCart>
 
-function useScrollReveal() {
-  useEffect(() => {
-    const targets = document.querySelectorAll<HTMLElement>([
-      '.intro .section-kicker', '.intro-heading', '.story-visual', '.intro-foot',
-      '.menu-head', '.menu-feature-photo', '.menu-content', '.interlude-content',
-      '.gallery-heading', '.gallery-tile', '.gallery-foot', '.location-top',
-      '.location-card', '.map-panel', '.contact-left', '.contact-right',
-      '.reservation-heading', '.reservation-form', '.menu-page-hero-copy',
-      '.menu-page-intro', '.menu-page-filter', '.full-dish', '.full-menu-empty',
-      '.menu-page-bottom'
-    ].join(','))
-    if (!targets.length) return
-    const revealImmediately = () => targets.forEach(target => target.classList.add('is-visible'))
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
-      revealImmediately()
-      return
-    }
-    document.documentElement.classList.add('motion-ready')
-    targets.forEach((target, index) => {
-      target.dataset.scrollReveal = 'true'
-      target.style.setProperty('--reveal-delay', `${(index % 4) * 65}ms`)
-    })
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return
-        entry.target.classList.add('is-visible')
-        observer.unobserve(entry.target)
-      })
-    }, { threshold: 0.12, rootMargin: '0px 0px -7% 0px' })
-    targets.forEach(target => observer.observe(target))
-    return () => {
-      observer.disconnect()
-      document.documentElement.classList.remove('motion-ready')
-    }
-  }, [])
-}
-
 function SeoMetadata({ page = 'home' }: { page?: 'home' | 'menu' }) {
   useEffect(() => {
     const title = page === 'menu' ? `${restaurant.name} | Menu` : `${restaurant.name} — A place to gather`
@@ -191,7 +154,6 @@ function ContactForm() {
 }
 
 function HomePage() {
-  useScrollReveal()
   const reduce = useReducedMotion()
   const cart = useRestaurantCart()
   const [cartOpen, setCartOpen] = useState(false)
@@ -243,7 +205,6 @@ function HomePage() {
 }
 
 function MenuPage() {
-  useScrollReveal()
   const cart = useRestaurantCart()
   const [cartOpen, setCartOpen] = useState(false)
   const [category, setCategory] = useState('All')
