@@ -30,8 +30,8 @@ export const restaurant = {
   address: '', // Complete verified postal address
   latitude: null as number | null,
   longitude: null as number | null,
-  googleMapsPlaceUrl: 'https://maps.app.goo.gl/PFpuCE8Fdz1P9MkR8',
-  googleMapsDirectionsUrl: 'https://maps.app.goo.gl/PFpuCE8Fdz1P9MkR8',
+  googleMapsPlaceUrl: '',
+  googleMapsDirectionsUrl: '',
   googleMapsEmbedUrl: '',
   currency: 'INR',
   locale: 'en-IN',
