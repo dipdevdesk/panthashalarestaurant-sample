@@ -217,3 +217,8 @@ html{scroll-padding-top:84px}
 .reservation-jump:hover{text-decoration:underline;text-underline-offset:4px}
 .map-panel-live:before,.map-panel-live:after{display:none}
 @media(max-width:1000px){.nav-actions .nav-cta:not(.cart-nav-button){display:none}}
+
+
+/* Focused viewport and motion refinements */
+.hero{height:100vh;height:100dvh;min-height:0}
+:where(a,button){transition-timing-function:cubic-bezier(.22,1,.36,1)}
