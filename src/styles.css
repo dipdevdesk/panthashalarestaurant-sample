@@ -579,3 +579,7 @@ html.motion-ready [data-scroll-reveal].is-visible {
   .hero-caption { bottom: 12px; }
   .menu-page-hero { height: 410px; }
 }
+
+@media (min-width: 761px) and (max-width: 980px) {
+  .mobile-menu { top: 82px; max-height: calc(100dvh - 82px); }
+}
