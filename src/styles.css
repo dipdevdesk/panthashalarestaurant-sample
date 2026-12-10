@@ -222,3 +222,80 @@ html{scroll-padding-top:84px}
 /* Focused viewport and motion refinements */
 .hero{height:100vh;height:100dvh;min-height:0}
 :where(a,button){transition-timing-function:cubic-bezier(.22,1,.36,1)}
+
+
+/* Visual balance refinement — preserve the existing layered compositions */
+.intro{padding-top:132px;padding-bottom:108px}
+.intro-grid{gap:12%;margin-top:64px}
+.story-visual{height:510px}
+.story-photo{width:76%;height:89%}
+.story-note{left:3%;bottom:6%;padding:23px 26px}
+.story-orbit{right:1%;top:3%;width:108px;height:108px}
+.intro-foot{margin-top:84px}
+.menu-section{padding-top:112px;padding-bottom:122px}
+.menu-head{margin-bottom:64px}
+.menu-content{padding-left:9%}
+.category-row{gap:10px;margin:32px 0 25px}
+.dish{padding-top:15px;padding-bottom:15px}
+.interlude-content{max-width:620px}
+.interlude-side{right:5%}
+.gallery-section{padding-top:124px;padding-bottom:128px}
+.gallery-heading{margin-bottom:64px}
+.gallery-grid{gap:18px}
+.gallery-foot{margin-top:28px}
+.location-section{padding-top:108px;padding-bottom:118px}
+.location-layout{gap:38px;margin-top:64px}
+.location-card{padding:40px 42px}
+.location-icon{margin-bottom:30px}
+.location-actions{gap:10px;margin-top:27px}
+.contact-section{padding-top:128px;padding-bottom:118px;gap:17%}
+.contact-flower{right:9%;font-size:82px}
+.contact-detail{gap:19px;padding:21px 0}
+.contact-social{margin-top:14px}
+.menu-page-body{padding-top:112px;padding-bottom:112px}
+.menu-page-intro{gap:52px}
+.menu-page-filter{margin-top:56px;margin-bottom:40px}
+.full-menu-grid{gap:46px 34px}
+.full-dish-meta{gap:20px;padding-top:20px}
+
+@media(max-width:1000px){
+  .intro-grid{gap:8%}
+  .story-visual{height:470px}
+  .menu-content{padding-left:7%}
+  .location-layout{gap:24px}
+  .contact-section{gap:10%}
+}
+@media(max-width:760px){
+  .intro{padding-top:88px;padding-bottom:76px}
+  .intro-grid{gap:36px;margin-top:42px}
+  .story-visual{height:405px;margin-left:0;margin-right:2%}
+  .story-photo{width:82%;height:87%}
+  .story-note{left:2%;bottom:4%;padding:17px 19px}
+  .story-orbit{right:0;top:2%;width:88px;height:88px;padding:12px}
+  .intro-foot{margin-top:62px}
+  .menu-section{padding-top:82px;padding-bottom:84px}
+  .menu-head{margin-bottom:40px}
+  .menu-content{padding-left:0}
+  .category-row{gap:7px;margin:22px 0}
+  .dish{padding-top:13px;padding-bottom:13px}
+  .interlude-content{max-width:88%}
+  .interlude-side{right:3%}
+  .gallery-section{padding-top:88px;padding-bottom:90px}
+  .gallery-heading{margin-bottom:40px}
+  .gallery-grid{gap:12px}
+  .gallery-foot{margin-top:22px}
+  .location-section{padding-top:82px;padding-bottom:86px}
+  .location-layout{gap:18px;margin-top:44px}
+  .location-card{padding:30px;min-height:350px}
+  .location-icon{margin-bottom:24px}
+  .location-actions{gap:8px;margin-top:22px}
+  .contact-section{padding-top:88px;padding-bottom:86px;gap:50px}
+  .contact-flower{right:4%;font-size:62px}
+  .contact-detail{gap:14px;padding:17px 0}
+  .contact-social{margin-top:10px}
+  .menu-page-body{padding-top:80px;padding-bottom:82px}
+  .menu-page-intro{gap:28px}
+  .menu-page-filter{margin-top:36px;margin-bottom:28px}
+  .full-menu-grid{gap:34px}
+  .full-dish-meta{gap:14px;padding-top:16px}
+}
