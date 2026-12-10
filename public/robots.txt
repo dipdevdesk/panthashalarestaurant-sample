@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Add a Sitemap: https://YOUR_DOMAIN/sitemap.xml line after replacing the domain in sitemap.xml.
