@@ -23,27 +23,19 @@ export const restaurant = {
   description: 'Discover Panthashala Restaurant — food, atmosphere and the experience.',
   logo: '',
   siteUrl: '', // e.g. https://www.your-restaurant-domain.com
-  phone: '+917501481011', // Public phone, preferably E.164: +91XXXXXXXXXX
-  whatsappNumber: '07501481011', // wa.me format: digits only, country code included, no + or spaces
+  phone: '', // Public phone, preferably E.164: +91XXXXXXXXXX
+  whatsappNumber: '', // wa.me format: digits only, country code included, no + or spaces
   email: '',
   instagramUrl: '',
-  address: 'Deshbandhu Rd, Doctor Para, Rampurhat, West Bengal 731224', // Complete verified postal address
+  address: '', // Complete verified postal address
   latitude: null as number | null,
   longitude: null as number | null,
-  googleMapsPlaceUrl: 'https://maps.app.goo.gl/8TZ1jHyWVAMmFgCj6',
-  googleMapsDirectionsUrl: 'https://maps.app.goo.gl/8TZ1jHyWVAMmFgCj6',
+  googleMapsPlaceUrl: '',
+  googleMapsDirectionsUrl: '',
   googleMapsEmbedUrl: '',
   currency: 'INR',
   locale: 'en-IN',
-  openingHours: [
-    { day: 'Monday', opens: '08:30', closes: '22:30' },
-    { day: 'Tuesday', opens: '08:30', closes: '22:30' },
-    { day: 'Wednesday', opens: '08:30', closes: '22:30' },
-    { day: 'Thursday', opens: '08:30', closes: '22:30' },
-    { day: 'Friday', opens: '08:30', closes: '22:30' },
-    { day: 'Saturday', opens: '08:30', closes: '22:30' },
-    { day: 'Sunday', opens: '08:30', closes: '22:30' },
-  ] as OpeningHour[],
+  openingHours: [] as OpeningHour[],
   ordering: {
     deliveryEnabled: true,
     pickupEnabled: true,
